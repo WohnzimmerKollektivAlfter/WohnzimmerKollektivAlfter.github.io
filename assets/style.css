@@ -430,7 +430,7 @@ a:hover {
   .theme-toggle {
     right: 64px;
   }
- 
+
   nav ul:not(:popover-open) {
     display: none;
   }
