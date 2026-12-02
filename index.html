@@ -637,15 +637,15 @@ updateThemeLabel();
 themeToggle.addEventListener("click", () => {
   const next = currentTheme() === "dark" ? "light" : "dark";
   root.dataset.theme = next;
-try {
-  sessionStorage.setItem("theme", next);
-} catch (e) {
-  /* Wenn der Speicherzugriff verweigert wird (z. B. wenn in den
-     Browser-Einstellungen das Speichern von Daten deaktiviert ist),
-     funktioniert das Umschalten trotzdem – nur bleibt die Wahl dann
-     nicht über das Schließen des Tabs hinaus erhalten. Das ist
-     gewollt, daher ist hier keine weitere Fehlerbehandlung nötig. */
-}
+  try {
+    sessionStorage.setItem("theme", next);
+  } catch (e) {
+    /* Wenn der Speicherzugriff verweigert wird (z. B. wenn in den
+       Browser-Einstellungen das Speichern von Daten deaktiviert ist),
+       funktioniert das Umschalten trotzdem – nur bleibt die Wahl dann
+       nicht über das Schließen des Tabs hinaus erhalten. Das ist
+       gewollt, daher ist hier keine weitere Fehlerbehandlung nötig. */
+  }
   updateThemeLabel();
 });
 
