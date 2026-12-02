@@ -558,12 +558,13 @@ document.addEventListener("DOMContentLoaded", () => {
       menu.style.maxHeight = `${Math.max(0, window.innerHeight - topPx)}px`;
     });
 
-    // Der Browser meldet jedes Öffnen und Schließen des Menüs hier –
+    // Der Browser meldet jedes Öffnen und Schließen des Menüs –
     // auch wenn es durch Klick außerhalb oder die Escape-Taste
-    // geschlossen wurde. Wir nutzen das, um den Burger-Button auf den
-    // neuen Zustand zu setzen: den Hinweistext („Menü öffnen“ /
-    // „Menü schließen“) für Screenreader und die Animation, bei der
-    // die drei Striche zu einem Kreuz werden.
+    // geschlossen wurde. Wir nutzen diese Meldung, um den
+    // Burger-Button auf den neuen Zustand zu setzen: den
+    // Hinweistext („Menü öffnen“ / „Menü schließen“) für Screenreader
+    // und die Animation, bei der die drei Striche zu einem Kreuz
+    // werden.
     menu.addEventListener("toggle", (event) => {
       const isOpen = event.newState === "open";
 
