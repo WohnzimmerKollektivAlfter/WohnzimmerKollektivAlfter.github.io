@@ -67,6 +67,7 @@ header.hero {
   text-align: center;
   color: #fff;
   overflow: hidden;
+  background: #11181f;
 }
 
 header.hero img {
