@@ -123,6 +123,13 @@ header.hero p.tag {
   max-width: 600px;
 }
 
+header.hero .hero-copy {
+  padding-block: 10px;
+  padding-inline: 18px;
+  border-radius: 8px;
+  background: rgba(17, 24, 31, .86);
+}
+
 nav {
   position: sticky;
   top: 0;
@@ -653,13 +660,6 @@ nav.open .nav-toggle .bar:nth-child(3) {
 :focus-visible {
   outline: 3px solid var(--color-link-hover);
   outline-offset: 3px;
-}
-
-header.hero .hero-copy {
-  padding-block: 10px;
-  padding-inline: 18px;
-  border-radius: 8px;
-  background: rgba(17, 24, 31, .86);
 }
 
 @media (prefers-reduced-motion: no-preference) {
