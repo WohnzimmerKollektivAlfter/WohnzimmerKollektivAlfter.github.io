@@ -83,6 +83,7 @@
   class="theme-toggle"
   type="button"
   aria-label="Farbschema wechseln"
+  aria-pressed="false"
   title="Farbschema wechseln"
 >
   <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
@@ -653,6 +654,7 @@ function updateThemeLabel() {
     : "Dunklen Modus aktivieren";
   themeToggle.setAttribute("aria-label", label);
   themeToggle.title = label;
+  themeToggle.setAttribute("aria-pressed", String(currentTheme() === "dark"));
 }
 
 updateThemeLabel();
