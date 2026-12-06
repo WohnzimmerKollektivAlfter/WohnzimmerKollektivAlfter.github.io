@@ -399,8 +399,15 @@ a:hover {
   letter-spacing: .5px;
 }
 
-.cta:hover{background:var(--color-accent-hover);color:var(--color-link);}
-.cta,.cta:hover{color:var(--color-cta-text);}
+.cta:hover {
+  background: var(--color-accent-hover);
+  color: var(--color-link);
+}
+
+.cta,
+.cta:hover {
+  color: var(--color-cta-text);
+}
 
 .site-footer {
   text-align: center;
