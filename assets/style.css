@@ -266,15 +266,6 @@ section h2 {
   margin-block: 0 8px;
 }
 
-section .kicker {
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 1rem;
-  color: var(--color-heading);
-  font-weight: 600;
-  margin-block: 0 6px;
-}
-
 #neuigkeiten .news-item + .news-item {
   margin-block-start: 2rem;
 }
