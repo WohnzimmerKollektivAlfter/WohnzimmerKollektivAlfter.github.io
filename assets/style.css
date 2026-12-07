@@ -47,6 +47,10 @@ body {
   transform: none;
 }
 
+main :is(p, ul, ol, h2, h3, h4, address, details, figcaption) {
+  max-width: 65ch;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
