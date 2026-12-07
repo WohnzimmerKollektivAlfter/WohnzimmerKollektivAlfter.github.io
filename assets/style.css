@@ -508,10 +508,10 @@ a:hover {
 
   /* Der Burger-Button hat eine feste Größe von 48×48 Pixel.
      Zusammen mit dem Abstand über und unter ihm ist die
-     Navigationsleiste dadurch immer genau 64 Pixel hoch.
-     Das Menü weiter unten wird genau an diesen Wert
-     angepasst (top: 64px), damit es direkt unter der
-     Leiste erscheint. */
+     Navigationsleiste dadurch immer genau so hoch wie
+     --nav-height (aktuell 64px). Das Menü weiter unten
+     orientiert sich an derselben Variablen, damit es direkt
+     unter der Leiste erscheint. */
   .nav-toggle {
     display: flex;
     flex-direction: column;
