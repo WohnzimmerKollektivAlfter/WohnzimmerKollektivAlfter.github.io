@@ -166,6 +166,7 @@ nav ul {
   justify-content: center;
   flex-wrap: wrap;
   column-gap: 6px;
+  max-width: none;
 }
 
 @media (min-width: 641px) {
