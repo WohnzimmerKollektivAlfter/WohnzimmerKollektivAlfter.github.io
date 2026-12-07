@@ -29,7 +29,10 @@ body {
   text-align: start;
 }
 
-p {
+p,
+ul,
+ol,
+address {
   max-width: 65ch;
   hyphens: auto;
   text-wrap: pretty;
