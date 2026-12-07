@@ -373,7 +373,6 @@ figcaption {
   height: 220px;
   object-fit: cover;
   border-radius: 4px;
-  filter: saturate(.55) contrast(1.02) sepia(.14);
 }
 
 .gallery figcaption {
@@ -449,10 +448,19 @@ a:hover {
 }
 
 .site-footer img {
+  width: 56px;
   height: 56px;
-  width: auto;
+  object-fit: cover;
+  border-radius: 50%;
   opacity: 0.9;
   margin-block-end: 14px;
+}
+
+@media (prefers-contrast: more) {
+  .site-footer img {
+    outline: 1px solid var(--color-border);
+    outline-offset: 2px;
+  }
 }
 
 .footer-credit {
