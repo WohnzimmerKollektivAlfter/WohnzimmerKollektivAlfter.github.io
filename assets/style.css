@@ -303,17 +303,17 @@ section h2 {
   background: var(--color-surface-soft);
   border: 2px solid var(--color-accent);
   border-radius: 4px;
-  padding-block: 26px 6px;
+  padding-block: 26px;
   padding-inline: 26px;
   margin-block: 28px;
 }
 
-.panel h3 {
-  margin-block-start: 0;
+.panel > :last-child {
+  margin-block-end: 0;
 }
 
-.panel p {
-  letter-spacing: .3px;
+.panel h3 {
+  margin-block-start: 0;
 }
 
 .callout {
