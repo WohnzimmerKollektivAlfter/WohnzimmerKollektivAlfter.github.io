@@ -454,7 +454,7 @@ a:hover {
   width: 56px;
   height: 56px;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 6px;
   opacity: 0.9;
   margin-block-end: 14px;
 }
